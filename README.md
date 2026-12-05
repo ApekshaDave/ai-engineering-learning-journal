@@ -29,10 +29,10 @@ Rather than simply learning how to use existing libraries and frameworks, I want
 
 This learning journey involves four programming languages, each serving different areas of AI engineering.
 
-- python
-- typescript
-- rust
-- julia
+- Python
+- Typescript
+- Rust
+- Julia
 
 ---
 
