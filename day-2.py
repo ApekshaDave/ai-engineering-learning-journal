@@ -1,3 +1,4 @@
+# covers topic - ReLU , bias and broadcasting
 class vector:
   def __init__(self,data):
     self.data = list(data)
